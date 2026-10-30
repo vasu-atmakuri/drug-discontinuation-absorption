@@ -1,0 +1,44 @@
+{
+ "sample_event_molecules": 1269,
+ "short_baseline_loo": {
+  "unreplaced": 0.039,
+  "ci": [
+   -0.071,
+   0.113
+  ],
+  "first_stage": -0.836,
+  "F": 360.5,
+  "reduced_form": -0.033,
+  "rf_ci": [
+   -0.098,
+   0.051
+  ],
+  "cells": 47595,
+  "events": 1212,
+  "clusters": 1021
+ },
+ "short_baseline_full_depth": {
+  "unreplaced": 0.134,
+  "ci": [
+   0.073,
+   0.19
+  ],
+  "first_stage": -0.966,
+  "F": 982.0,
+  "reduced_form": -0.129,
+  "rf_ci": [
+   -0.183,
+   -0.073
+  ],
+  "cells": 47596,
+  "events": 1212,
+  "clusters": 1021
+ },
+ "short_baseline_gap_full_minus_loo": {
+  "est": 0.094,
+  "ci": [
+   0.048,
+   0.169
+  ]
+ }
+}

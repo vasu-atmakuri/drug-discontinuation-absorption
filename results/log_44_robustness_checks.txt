@@ -1,0 +1,55 @@
+year 2013 1056399
+year 2014 1140473
+year 2015 1223093
+year 2016 1281275
+year 2017 1347602
+year 2018 1396286
+year 2019 1438997
+year 2020 1463553
+year 2021 1515266
+year 2022 1565790
+year 2023 1627200
+year 2024 1629590
+year 2025 1622957
+chunk 0
+chunk 500
+chunk 1000
+recalls_longwindow_impute0 {'unreplaced': -0.053, 'ci': [-0.257, 0.084], 'F': 437.0, 'cells': 47869, 'events': 1207} small {'unreplaced': 0.164, 'ci': [-0.068, 0.428], 'F': 1338.1, 'cells': 23599, 'events': 1095} large {'unreplaced': -0.068, 'ci': [-0.291, 0.093], 'F': 353.9, 'cells': 23928, 'events': 820}
+recall ES (long window): {-4: (-0.015, 0.16, -0.001), -3: (-0.206, 0.079, 0.003), -2: (-0.212, 0.044, -0.1), -1: (-0.249, 0.106, -0.054), 0: (-0.536, 0.125, -0.103), 1: (-0.862, 0.051, -0.14), 2: (-0.93, 0.042, -0.187), 3: (-0.957, 0.125, -0.168), 4: (-1.037, 0.102, -0.113)}
+recalls_longwindow_impute1 {'unreplaced': -0.052, 'ci': [-0.256, 0.091], 'F': 395.1, 'cells': 48983, 'events': 1225} small {'unreplaced': 0.168, 'ci': [-0.055, 0.445], 'F': 1265.4, 'cells': 24532, 'events': 1113} large {'unreplaced': -0.067, 'ci': [-0.313, 0.086], 'F': 365.6, 'cells': 24114, 'events': 825}
+recalls_longwindow_impute10 {'unreplaced': -0.04, 'ci': [-0.268, 0.085], 'F': 355.7, 'cells': 54435, 'events': 1247} small {'unreplaced': 0.223, 'ci': [-0.051, 0.561], 'F': 1143.1, 'cells': 29135, 'events': 1120} large {'unreplaced': -0.059, 'ci': [-0.292, 0.081], 'F': 339.4, 'cells': 24988, 'events': 840}
+year 2013 1409183
+year 2014 1510578
+year 2015 1606600
+year 2016 1677202
+year 2017 1755394
+year 2018 1805647
+year 2019 1843090
+year 2020 1856710
+year 2021 1910126
+year 2022 1962212
+year 2023 2018603
+year 2024 1996875
+year 2025 1963038
+chunk 0
+chunk 500
+chunk 1000
+chunk 1500
+chunk 2000
+chunk 2500
+exits_impute0 {'unreplaced': 0.095, 'ci': [0.025, 0.169], 'F': 3395.9, 'cells': 90725, 'events': 2357} small {'unreplaced': 0.135, 'ci': [0.063, 0.208], 'F': 21902.7, 'cells': 45410, 'events': 2176} large {'unreplaced': 0.09, 'ci': [0.007, 0.16], 'F': 3109.7, 'cells': 44698, 'events': 1570}
+exits_impute1 {'unreplaced': 0.094, 'ci': [0.025, 0.161], 'F': 3135.8, 'cells': 92129, 'events': 2366} small {'unreplaced': 0.138, 'ci': [0.061, 0.209], 'F': 18970.4, 'cells': 46627, 'events': 2185} large {'unreplaced': 0.089, 'ci': [0.015, 0.16], 'F': 3037.2, 'cells': 44881, 'events': 1571}
+exits_impute10 {'unreplaced': 0.089, 'ci': [0.004, 0.162], 'F': 2568.4, 'cells': 103770, 'events': 2413} small {'unreplaced': 0.156, 'ci': [0.085, 0.223], 'F': 15326.1, 'cells': 56559, 'events': 2195} large {'unreplaced': 0.085, 'ci': [0.007, 0.148], 'F': 2268.1, 'cells': 46593, 'events': 1590}
+recall_fulldepth_minus_loo {'est': 0.121, 'ci': [0.062, 0.225]}
+recall_small_minus_large {'est': 0.147, 'ci': [-0.057, 0.382]}
+recall_longwindow_small_minus_large {'est': 0.233, 'ci': [-0.017, 0.539]}
+exit_small_minus_large {'est': 0.045, 'ci': [-0.072, 0.144]}
+small_markets_recall_minus_exit {'est': 0.047, 'ci': [-0.148, 0.279]}
+exits cluster mol {'unreplaced': 0.095, 'ci': [0.029, 0.168], 'F': 3368.5, 'cells': 90725, 'events': 2357}
+exits cluster lab {'unreplaced': 0.095, 'ci': [0.02, 0.168], 'F': 2853.2, 'cells': 90725, 'events': 2357}
+recalls cluster mol {'unreplaced': 0.035, 'ci': [-0.069, 0.127], 'F': 376.4, 'cells': 50094, 'events': 1267}
+recalls cluster lab {'unreplaced': 0.035, 'ci': [-0.096, 0.131], 'F': 344.3, 'cells': 50094, 'events': 1267}
+small, molecule clusters: {'unreplaced': 0.135, 'ci': [0.051, 0.202], 'F': 21898.6, 'cells': 45410, 'events': 2176} {'unreplaced': 0.182, 'ci': [0.003, 0.38], 'F': 651.8, 'cells': 24853, 'events': 1148}
+early warning, volume weighted {'AUC': 0.621, 'AP': 0.035, 'AUC_unweighted': 0.682, 'exiting_volume_share': 0.0192}
+top-3 state share of the national loss (median) {'exits': 0.525, 'recalls': 0.588}
+DONE

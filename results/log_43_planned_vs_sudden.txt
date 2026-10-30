@@ -1,0 +1,54 @@
+year 2013 1409183
+year 2014 1510578
+year 2015 1606600
+year 2016 1677202
+year 2017 1755394
+year 2018 1805647
+year 2019 1843090
+year 2020 1856710
+year 2021 1910126
+year 2022 1962212
+year 2023 2018603
+year 2024 1996875
+year 2025 1963038
+chunk 0
+chunk 400
+chunk 800
+chunk 1200
+chunk 1600
+chunk 2000
+chunk 2400
+exits timing own {-4: -0.079, -3: -0.226, -2: -0.355, -1: -0.457, 0: -0.579, 1: -0.893, 2: -1.017, 3: -1.037, 4: -1.049}
+exits timing inc {-4: 0.125, -3: 0.214, -2: 0.358, -1: 0.445, 0: 0.524, 1: 0.737, 2: 0.84, 3: 0.912, 4: 0.908}
+exits timing ent_new {-4: 0.002, -3: 0.012, -2: 0.027, -1: 0.035, 0: 0.057, 1: 0.091, 2: 0.109, 3: 0.111, 4: 0.107}
+exits timing ent_state {-4: -0.002, -3: -0.004, -2: -0.002, -1: -0.004, 0: 0.003, 1: 0.012, 2: 0.018, 3: 0.016, 4: 0.011}
+exits units main {'unreplaced': 0.075, 'ci': [-0.104, 0.25], 'first_stage': -0.997, 'F': 4054.6, 'reduced_form': -0.075, 'rf_ci': [-0.25, 0.101], 'cells': 90542, 'events': 2356, 'clusters': 2356}
+exits units small {'unreplaced': 0.191, 'ci': [0.074, 0.286], 'first_stage': -1.025, 'F': 3352.1, 'reduced_form': -0.196, 'rf_ci': [-0.297, -0.075], 'cells': 45251, 'events': 2175, 'clusters': 2175}
+exits units large {'unreplaced': 0.059, 'ci': [-0.14, 0.246], 'first_stage': -0.995, 'F': 3077.2, 'reduced_form': -0.058, 'rf_ci': [-0.249, 0.14], 'cells': 44675, 'events': 1570, 'clusters': 1570}
+year 2013 1059108
+year 2014 1143479
+year 2015 1226109
+year 2016 1284243
+year 2017 1350438
+year 2018 1399101
+year 2019 1441960
+year 2020 1466596
+year 2021 1518455
+year 2022 1568802
+year 2023 1630108
+year 2024 1632329
+year 2025 1625537
+chunk 0
+chunk 400
+chunk 800
+chunk 1200
+recalls timing own {-2: 0.049, -1: 0.044, 0: -0.337, 1: -0.771, 2: -0.869, 3: -0.89, 4: -0.974}
+recalls timing inc {-2: -0.06, -1: -0.036, 0: 0.36, 1: 0.721, 2: 0.82, 3: 0.956, 4: 1.025}
+recalls timing ent_new {-2: 0.0, -1: 0.0, 0: 0.019, 1: 0.03, 2: 0.021, 3: 0.016, 4: 0.024}
+recalls timing ent_state {-2: 0.0, -1: 0.0, 0: 0.001, 1: 0.005, 2: 0.018, 3: 0.023, 4: 0.023}
+recalls units main {'unreplaced': 0.084, 'ci': [-0.349, 0.447], 'first_stage': -0.875, 'F': 71.2, 'reduced_form': -0.074, 'rf_ci': [-0.463, 0.241], 'cells': 49993, 'events': 1266, 'clusters': 1064}
+recalls units small {'unreplaced': 0.184, 'ci': [-0.221, 0.504], 'first_stage': -0.805, 'F': 65.2, 'reduced_form': -0.148, 'rf_ci': [-0.412, 0.149], 'cells': 24770, 'events': 1147, 'clusters': 960}
+recalls units large {'unreplaced': 0.041, 'ci': [-0.557, 0.464], 'first_stage': -0.897, 'F': 61.2, 'reduced_form': -0.037, 'rf_ci': [-0.51, 0.383], 'cells': 24866, 'events': 854, 'clusters': 757}
+{'events': 2461, 'by_year': {2015: 223, 2016: 192, 2017: 232, 2018: 325, 2019: 296, 2020: 209, 2021: 183, 2022: 185, 2023: 293, 2024: 323}, 'category_share': {'N': 0.76, 'I': 0.177, 'S': 0.063}, 'form_share': {'TAB': 0.503, 'ML': 0.22, 'CAP': 0.143, 'GM': 0.076, 'EA': 0.043, 'TDP': 0.009}, 'national_depth_median': 0.931, 'suppliers_median': 9.0, 'baseline_molecule_rx_per_state_median': 1520.0, 'states_per_event_median': 46.0} {'event_molecules': 1310, 'recall_events': 1098, 'by_year': {2014: 28, 2015: 92, 2016: 120, 2017: 125, 2018: 174, 2019: 134, 2020: 115, 2021: 121, 2022: 107, 2023: 102, 2024: 120, 2025: 72}, 'category_share': {'N': 0.815, 'S': 0.114, 'I': 0.072}, 'form_share': {'TAB': 0.425, 'ML': 0.324, 'CAP': 0.113, 'GM': 0.064, 'EA': 0.06, 'TDP': 0.013}, 'national_depth_median': 0.213, 'suppliers_median': 8.0, 'baseline_molecule_rx_per_state_median': 1561.8, 'states_per_event_median': 47.0}
+reach {1: {'share_of_exiting_products': 0.036, 'share_of_exiting_volume': 0.016, 'share_of_all_products_flagged': 0.01}, 5: {'share_of_exiting_products': 0.143, 'share_of_exiting_volume': 0.059, 'share_of_all_products_flagged': 0.05}, 10: {'share_of_exiting_products': 0.247, 'share_of_exiting_volume': 0.104, 'share_of_all_products_flagged': 0.1}, 20: {'share_of_exiting_products': 0.429, 'share_of_exiting_volume': 0.197, 'share_of_all_products_flagged': 0.2}}
+DONE

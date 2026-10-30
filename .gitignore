@@ -1,0 +1,15 @@
+# Data are public but large; they are downloaded and rebuilt, not committed (see README).
+data/raw/
+data/derived/
+data/rebuild/
+
+# Kept locally only
+archive/
+notes/
+manuscript/
+
+# Python and macOS
+__pycache__/
+*.pyc
+.venv*/
+.DS_Store

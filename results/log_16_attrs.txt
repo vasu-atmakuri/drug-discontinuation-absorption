@@ -1,0 +1,3 @@
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/16_attrs.py:12: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  s["release"]=s.fda_name.fillna("").str.upper().str.contains(REL,regex=True).astype(int)
+products 57585 with strength parsed 0.732 release-modified 0.099

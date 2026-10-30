@@ -1,0 +1,50 @@
+year 2013 1409183
+year 2014 1510578
+year 2015 1606600
+year 2016 1677202
+year 2017 1755394
+year 2018 1805647
+year 2019 1843090
+year 2020 1856710
+year 2021 1910126
+year 2022 1962212
+year 2023 2018603
+year 2024 1996875
+year 2025 1963038
+chunk 0
+chunk 400
+chunk 800
+chunk 1200
+chunk 1600
+chunk 2000
+chunk 2400
+exits {'main': {'unreplaced': 0.095, 'ci': [0.025, 0.169], 'first_stage': -0.954, 'F': 3395.9, 'reduced_form': -0.09, 'rf_ci': [-0.163, -0.024], 'cells': 90725, 'events': 2357, 'clusters': 2357}, 'small': {'unreplaced': 0.135, 'ci': [0.063, 0.208], 'first_stage': -0.973, 'F': 21902.7, 'reduced_form': -0.131, 'rf_ci': [-0.202, -0.062], 'cells': 45410, 'events': 2176, 'clusters': 2176}, 'large': {'unreplaced': 0.09, 'ci': [0.007, 0.16], 'first_stage': -0.955, 'F': 3109.7, 'reduced_form': -0.086, 'rf_ci': [-0.156, -0.007], 'cells': 44698, 'events': 1570, 'clusters': 1570}}
+exits replaced by {'inc': {'share': 0.827, 'ci': [0.713, 0.911]}, 'ent_new': {'share': 0.105, 'ci': [0.027, 0.193]}, 'ent_state': {'share': 0.016, 'ci': [-0.003, 0.033]}, 'samelab': {'share': -0.044, 'ci': [-0.089, -0.014]}}
+exits timing own/inc/ent_new/molecule {-4: (-0.079, 0.125, 0.002, 0.035), -3: (-0.226, 0.214, 0.012, -0.02), -2: (-0.355, 0.358, 0.027, 0.003), -1: (-0.457, 0.445, 0.035, -0.014), 0: (-0.579, 0.524, 0.057, -0.035), 1: (-0.893, 0.737, 0.091, -0.093), 2: (-1.017, 0.84, 0.109, -0.091), 3: (-1.037, 0.912, 0.111, -0.035), 4: (-1.049, 0.908, 0.107, -0.064)}
+year 2013 1056399
+year 2014 1140473
+year 2015 1223093
+year 2016 1281275
+year 2017 1347602
+year 2018 1396286
+year 2019 1438997
+year 2020 1463553
+year 2021 1515266
+year 2022 1565790
+year 2023 1627200
+year 2024 1629590
+year 2025 1622957
+chunk 0
+chunk 400
+chunk 800
+chunk 1200
+recalls {'main': {'unreplaced': -0.053, 'ci': [-0.257, 0.084], 'first_stage': -0.896, 'F': 437.0, 'reduced_form': 0.047, 'rf_ci': [-0.077, 0.223], 'cells': 47869, 'events': 1207, 'clusters': 1016}, 'small': {'unreplaced': 0.164, 'ci': [-0.068, 0.428], 'first_stage': -0.963, 'F': 1338.1, 'reduced_form': -0.158, 'rf_ci': [-0.414, 0.062], 'cells': 23599, 'events': 1095, 'clusters': 918}, 'large': {'unreplaced': -0.068, 'ci': [-0.291, 0.093], 'first_stage': -0.895, 'F': 353.9, 'reduced_form': 0.061, 'rf_ci': [-0.085, 0.251], 'cells': 23928, 'events': 820, 'clusters': 725}}
+recalls replaced by {'inc': {'share': 0.947, 'ci': [0.8, 1.167]}, 'ent_new': {'share': 0.057, 'ci': [0.005, 0.122]}, 'ent_state': {'share': 0.037, 'ci': [-0.012, 0.089]}, 'samelab': {'share': 0.014, 'ci': [-0.019, 0.056]}}
+recalls timing own/inc/ent_new/molecule {-4: (-0.015, 0.152, -0.002, 0.16), -3: (-0.206, 0.253, -0.008, 0.079), -2: (-0.212, 0.254, -0.012, 0.044), -1: (-0.249, 0.359, -0.012, 0.106), 0: (-0.536, 0.627, 0.016, 0.125), 1: (-0.862, 0.833, 0.039, 0.051), 2: (-0.93, 0.862, 0.063, 0.042), 3: (-0.957, 0.963, 0.076, 0.125), 4: (-1.037, 1.019, 0.083, 0.102)}
+describe {'event_molecules_with_cells': 2461, 'event_molecules_in_estimation': 2357, 'years': [2015, 2024], 'category_share': {'N': 0.76, 'I': 0.177, 'S': 0.063}, 'form_share': {'TAB': 0.503, 'ML': 0.22, 'CAP': 0.143, 'GM': 0.076, 'EA': 0.043, 'TDP': 0.009}, 'national_depth_median': 0.965, 'top3_state_share_median': 0.525, 'suppliers_median': 9.0, 'baseline_molecule_rx_per_state_median': 1520.0, 'states_per_event_median': 46.0} {'event_molecules_with_cells': 1272, 'event_molecules_in_estimation': 1207, 'years': [2015, 2025], 'category_share': {'N': 0.817, 'S': 0.111, 'I': 0.072}, 'form_share': {'TAB': 0.429, 'ML': 0.318, 'CAP': 0.113, 'GM': 0.065, 'EA': 0.06, 'TDP': 0.013}, 'national_depth_median': 0.135, 'top3_state_share_median': 0.593, 'suppliers_median': 8.0, 'baseline_molecule_rx_per_state_median': 1555.0, 'states_per_event_median': 46.5}
+pre-decline by group {'prior_recall': (36, 0.875, [-0.575, 2.45]), 'no_prior_recall': (1236, -0.256, [-0.381, -0.153]), 'cgmp': (236, -0.266, [-0.447, -0.149]), 'not_cgmp': (1036, -0.235, [-0.443, -0.046])}
+exit_minus_recall_unreplaced {'est': 0.148, 'ci': [-0.008, 0.4]}
+exit_minus_recall_new_entrant_share {'est': 0.048, 'ci': [-0.048, 0.167]}
+exit_minus_recall_incumbent_share {'est': -0.12, 'ci': [-0.396, 0.05]}
+exit_minus_recall_unreplaced_small {'est': -0.029, 'ci': [-0.328, 0.213]}
+DONE

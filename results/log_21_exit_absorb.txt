@@ -1,0 +1,12 @@
+main {'unreplaced': 0.095, 'ci': [0.025, 0.169], 'first_stage': -0.954, 'F': 3395.9, 'reduced_form': -0.09, 'rf_ci': [-0.163, -0.024], 'cells': 90725, 'events': 2357, 'clusters': 2357}
+events_true_exit 2509
+cells 91129
+event_molecules 2461
+median_national_depth 0.965
+main {'unreplaced': 0.095, 'ci': [0.025, 0.169], 'first_stage': -0.954, 'F': 3395.9, 'reduced_form': -0.09, 'rf_ci': [-0.163, -0.024], 'cells': 90725, 'events': 2357, 'clusters': 2357}
+four_quarters {'unreplaced': 0.069, 'ci': [0.003, 0.144], 'first_stage': -0.999, 'F': 8114.7, 'reduced_form': -0.069, 'rf_ci': [-0.145, -0.003], 'cells': 90695, 'events': 2357, 'clusters': 2357}
+state_clusters {'unreplaced': 0.095, 'ci': [0.02, 0.157], 'first_stage': -0.954, 'F': 5712.5, 'reduced_form': -0.09, 'rf_ci': [-0.147, -0.019], 'cells': 90725, 'events': 2357, 'clusters': 52}
+full_depth_instrument {'unreplaced': 0.104, 'ci': [0.037, 0.177], 'first_stage': -0.966, 'F': 3054.6, 'reduced_form': -0.1, 'rf_ci': [-0.175, -0.037], 'cells': 90755, 'events': 2361, 'clusters': 2361}
+unweighted {'unreplaced': 0.102, 'ci': [0.042, 0.16], 'first_stage': -0.966, 'F': 24657.8, 'reduced_form': -0.098, 'rf_ci': [-0.155, -0.04], 'cells': 90725, 'events': 2357, 'clusters': 2357}
+markets_below_1562 {'unreplaced': 0.135, 'ci': [0.063, 0.208], 'first_stage': -0.973, 'F': 21902.7, 'reduced_form': -0.131, 'rf_ci': [-0.202, -0.062], 'cells': 45410, 'events': 2176, 'clusters': 2176}
+markets_at_or_above_1562 {'unreplaced': 0.09, 'ci': [0.007, 0.16], 'first_stage': -0.955, 'F': 3109.7, 'reduced_form': -0.086, 'rf_ci': [-0.156, -0.007], 'cells': 44698, 'events': 1570, 'clusters': 1570}

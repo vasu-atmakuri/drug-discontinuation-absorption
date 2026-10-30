@@ -1,0 +1,184 @@
+{
+ "trend only (LR)": {
+  "AUC": 0.636,
+  "AUC_ci": [
+   0.61,
+   0.66
+  ],
+  "AP": 0.054,
+  "AP_ci": [
+   0.043,
+   0.066
+  ],
+  "prec_top1": 0.059,
+  "prec_top5": 0.073,
+  "AUC_by_year": [
+   0.65,
+   0.634,
+   0.668,
+   0.67,
+   0.648,
+   0.637,
+   0.694
+  ]
+ },
+ "product (LR)": {
+  "AUC": 0.651,
+  "AUC_ci": [
+   0.618,
+   0.678
+  ],
+  "AP": 0.053,
+  "AP_ci": [
+   0.041,
+   0.067
+  ],
+  "prec_top1": 0.059,
+  "prec_top5": 0.071,
+  "AUC_by_year": [
+   0.635,
+   0.636,
+   0.65,
+   0.678,
+   0.67,
+   0.65,
+   0.688
+  ]
+ },
+ "product+market+labeler (LR)": {
+  "AUC": 0.682,
+  "AUC_ci": [
+   0.651,
+   0.708
+  ],
+  "AP": 0.063,
+  "AP_ci": [
+   0.046,
+   0.077
+  ],
+  "prec_top1": 0.084,
+  "prec_top5": 0.088,
+  "AUC_by_year": [
+   0.664,
+   0.658,
+   0.697,
+   0.725,
+   0.721,
+   0.672,
+   0.674
+  ]
+ },
+ "product+market+labeler (GB)": {
+  "AUC": 0.682,
+  "AUC_ci": [
+   0.661,
+   0.703
+  ],
+  "AP": 0.063,
+  "AP_ci": [
+   0.05,
+   0.076
+  ],
+  "prec_top1": 0.099,
+  "prec_top5": 0.086,
+  "AUC_by_year": [
+   0.641,
+   0.635,
+   0.722,
+   0.715,
+   0.735,
+   0.69,
+   0.716
+  ]
+ },
+ "market+labeler only (GB)": {
+  "AUC": 0.612,
+  "AUC_ci": [
+   0.584,
+   0.634
+  ],
+  "AP": 0.046,
+  "AP_ci": [
+   0.035,
+   0.056
+  ],
+  "prec_top1": 0.061,
+  "prec_top5": 0.057,
+  "AUC_by_year": [
+   0.591,
+   0.595,
+   0.625,
+   0.629,
+   0.698,
+   0.634,
+   0.607
+  ]
+ },
+ "full without price (GB)": {
+  "AUC": 0.663,
+  "AUC_ci": [
+   0.638,
+   0.687
+  ],
+  "AP": 0.058,
+  "AP_ci": [
+   0.047,
+   0.071
+  ],
+  "prec_top1": 0.087,
+  "prec_top5": 0.078,
+  "AUC_by_year": [
+   0.614,
+   0.63,
+   0.706,
+   0.711,
+   0.723,
+   0.68,
+   0.699
+  ]
+ },
+ "AUC gain full GB minus trend-only": [
+  0.045,
+  0.023,
+  0.071
+ ],
+ "ECE full GB": 0.0062,
+ "lead announced next quarter": 0.721,
+ "lead announced 2-4 quarters ahead": 0.667,
+ "labeler-grouped CV AUC (GB)": 0.697,
+ "collapse label year-ahead AUC (GB)": 0.856,
+ "collapse base rate": 0.0658,
+ "LR coefficients": {
+  "log_price_rx": -0.309,
+  "hhi": -0.234,
+  "yoy": -0.163,
+  "age": -0.162,
+  "log_rx": -0.157,
+  "cat_N": -0.13,
+  "log_lab_rx": -0.093,
+  "trend": -0.086,
+  "lab_recalls8": -0.074,
+  "mol_yoy": -0.059,
+  "last_drop": -0.056,
+  "log_price_unit": -0.052,
+  "log_mol_rx": -0.05,
+  "unit_EA": -0.036,
+  "mol_entries4": -0.024,
+  "unit_ML": -0.02,
+  "recalled8": -0.009,
+  "own_share": -0.003,
+  "mol_exits4": 0.007,
+  "log_n_sup": 0.015,
+  "unit_GM": 0.027,
+  "unit_CAP": 0.029,
+  "unit_TAB": 0.036,
+  "lab_exits4": 0.058,
+  "price_trend": 0.06,
+  "rel_price_unit": 0.071,
+  "cv": 0.104,
+  "cat_I": 0.106,
+  "cat_S": 0.156,
+  "lab_exits_rate": 0.167,
+  "lab_n": 0.268
+ }
+}

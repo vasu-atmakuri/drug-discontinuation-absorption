@@ -1,0 +1,360 @@
+{
+ "exits": {
+  "replaced_by_samelab": {
+   "unreplaced": 0.044,
+   "ci": [
+    0.014,
+    0.089
+   ],
+   "first_stage": -0.955,
+   "F": 3455.3,
+   "reduced_form": -0.042,
+   "rf_ci": [
+    -0.085,
+    -0.013
+   ],
+   "cells": 90941,
+   "events": 2359,
+   "clusters": 2359,
+   "share_replaced": -0.044,
+   "share_ci": [
+    -0.089,
+    -0.014
+   ]
+  },
+  "replaced_by_inc": {
+   "unreplaced": -0.827,
+   "ci": [
+    -0.911,
+    -0.713
+   ],
+   "first_stage": -0.954,
+   "F": 3382.3,
+   "reduced_form": 0.789,
+   "rf_ci": [
+    0.692,
+    0.859
+   ],
+   "cells": 90800,
+   "events": 2358,
+   "clusters": 2358,
+   "share_replaced": 0.827,
+   "share_ci": [
+    0.713,
+    0.911
+   ]
+  },
+  "replaced_by_ent_state": {
+   "unreplaced": -0.016,
+   "ci": [
+    -0.033,
+    0.003
+   ],
+   "first_stage": -0.955,
+   "F": 3455.1,
+   "reduced_form": 0.015,
+   "rf_ci": [
+    -0.003,
+    0.032
+   ],
+   "cells": 90921,
+   "events": 2359,
+   "clusters": 2359,
+   "share_replaced": 0.016,
+   "share_ci": [
+    -0.003,
+    0.033
+   ]
+  },
+  "replaced_by_ent_new": {
+   "unreplaced": -0.105,
+   "ci": [
+    -0.193,
+    -0.027
+   ],
+   "first_stage": -0.955,
+   "F": 3286.4,
+   "reduced_form": 0.1,
+   "rf_ci": [
+    0.026,
+    0.187
+   ],
+   "cells": 90922,
+   "events": 2358,
+   "clusters": 2358,
+   "share_replaced": 0.105,
+   "share_ci": [
+    0.027,
+    0.193
+   ]
+  },
+  "price_dlp_mol": {
+   "est": 0.012,
+   "ci": [
+    -0.164,
+    0.186
+   ],
+   "cells": 88147,
+   "events": 2310
+  },
+  "price_dlp_inc": {
+   "est": 0.163,
+   "ci": [
+    -0.033,
+    0.323
+   ],
+   "cells": 85210,
+   "events": 2182
+  },
+  "price_dlp_inc_pre-2": {
+   "est": 0.053,
+   "ci": [
+    -0.059,
+    0.183
+   ],
+   "cells": 86077,
+   "events": 2202
+  },
+  "price_dlp_inc_pre-1": {
+   "est": 0.062,
+   "ci": [
+    -0.086,
+    0.188
+   ],
+   "cells": 85650,
+   "events": 2195
+  },
+  "replaced_by_inc_small": {
+   "unreplaced": -0.673,
+   "ci": [
+    -0.744,
+    -0.604
+   ],
+   "first_stage": -0.972,
+   "F": 22490.8,
+   "reduced_form": 0.654,
+   "rf_ci": [
+    0.587,
+    0.723
+   ],
+   "cells": 45484,
+   "events": 2177,
+   "clusters": 2177
+  },
+  "price_dlp_inc_small": {
+   "est": -0.049,
+   "ci": [
+    -0.117,
+    0.023
+   ],
+   "cells": 40718,
+   "events": 1989
+  },
+  "replaced_by_inc_large": {
+   "unreplaced": -0.844,
+   "ci": [
+    -0.929,
+    -0.729
+   ],
+   "first_stage": -0.955,
+   "F": 3109.7,
+   "reduced_form": 0.806,
+   "rf_ci": [
+    0.703,
+    0.889
+   ],
+   "cells": 44698,
+   "events": 1570,
+   "clusters": 1570
+  },
+  "price_dlp_inc_large": {
+   "est": 0.185,
+   "ci": [
+    -0.025,
+    0.375
+   ],
+   "cells": 43896,
+   "events": 1547
+  },
+  "cells": 91129
+ },
+ "recalls": {
+  "replaced_by_samelab": {
+   "unreplaced": 0.019,
+   "ci": [
+    0.004,
+    0.043
+   ],
+   "first_stage": -0.82,
+   "F": 301.6,
+   "reduced_form": -0.016,
+   "rf_ci": [
+    -0.034,
+    -0.003
+   ],
+   "cells": 50128,
+   "events": 1267,
+   "clusters": 1064,
+   "share_replaced": -0.019,
+   "share_ci": [
+    -0.043,
+    -0.004
+   ]
+  },
+  "replaced_by_inc": {
+   "unreplaced": -0.939,
+   "ci": [
+    -1.094,
+    -0.824
+   ],
+   "first_stage": -0.82,
+   "F": 301.6,
+   "reduced_form": 0.77,
+   "rf_ci": [
+    0.661,
+    0.891
+   ],
+   "cells": 50111,
+   "events": 1267,
+   "clusters": 1064,
+   "share_replaced": 0.939,
+   "share_ci": [
+    0.824,
+    1.094
+   ]
+  },
+  "replaced_by_ent_state": {
+   "unreplaced": -0.014,
+   "ci": [
+    -0.028,
+    -0.0
+   ],
+   "first_stage": -0.82,
+   "F": 301.6,
+   "reduced_form": 0.011,
+   "rf_ci": [
+    0.0,
+    0.022
+   ],
+   "cells": 50128,
+   "events": 1267,
+   "clusters": 1064,
+   "share_replaced": 0.014,
+   "share_ci": [
+    0.0,
+    0.028
+   ]
+  },
+  "replaced_by_ent_new": {
+   "unreplaced": -0.031,
+   "ci": [
+    -0.089,
+    0.004
+   ],
+   "first_stage": -0.82,
+   "F": 301.6,
+   "reduced_form": 0.026,
+   "rf_ci": [
+    -0.003,
+    0.07
+   ],
+   "cells": 50129,
+   "events": 1267,
+   "clusters": 1064,
+   "share_replaced": 0.031,
+   "share_ci": [
+    -0.004,
+    0.089
+   ]
+  },
+  "price_dlp_mol": {
+   "est": 0.266,
+   "ci": [
+    -0.093,
+    0.583
+   ],
+   "cells": 49545,
+   "events": 1058
+  },
+  "price_dlp_inc": {
+   "est": 0.12,
+   "ci": [
+    -0.222,
+    0.457
+   ],
+   "cells": 45283,
+   "events": 973
+  },
+  "price_dlp_inc_pre-2": {
+   "est": -0.012,
+   "ci": [
+    -0.088,
+    0.069
+   ],
+   "cells": 45662,
+   "events": 978
+  },
+  "price_dlp_inc_pre-1": {
+   "est": 0.025,
+   "ci": [
+    -0.086,
+    0.123
+   ],
+   "cells": 45681,
+   "events": 983
+  },
+  "replaced_by_inc_small": {
+   "unreplaced": -0.681,
+   "ci": [
+    -0.852,
+    -0.483
+   ],
+   "first_stage": -0.834,
+   "F": 621.6,
+   "reduced_form": 0.568,
+   "rf_ci": [
+    0.404,
+    0.708
+   ],
+   "cells": 24870,
+   "events": 1148,
+   "clusters": 960
+  },
+  "price_dlp_inc_small": {
+   "est": -0.041,
+   "ci": [
+    -0.139,
+    0.072
+   ],
+   "cells": 20849,
+   "events": 865
+  },
+  "replaced_by_inc_large": {
+   "unreplaced": -0.944,
+   "ci": [
+    -1.094,
+    -0.823
+   ],
+   "first_stage": -0.83,
+   "F": 298.8,
+   "reduced_form": 0.784,
+   "rf_ci": [
+    0.666,
+    0.901
+   ],
+   "cells": 24884,
+   "events": 854,
+   "clusters": 757
+  },
+  "price_dlp_inc_large": {
+   "est": 0.156,
+   "ci": [
+    -0.22,
+    0.512
+   ],
+   "cells": 24098,
+   "events": 727
+  },
+  "cells": 50213
+ }
+}

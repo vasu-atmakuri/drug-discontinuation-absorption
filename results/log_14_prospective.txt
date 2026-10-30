@@ -1,0 +1,2 @@
+y_fda {'positives': 85, 'base': 0.0065, 'AUC': 0.461, 'AUC_ci': [np.float64(0.371), np.float64(0.573)], 'AP': 0.0065, 'prec_top1': 0.008, 'prec_top5': 0.005}
+y_mdrp {'positives': 246, 'base': 0.0188, 'AUC': 0.639, 'AUC_ci': [np.float64(0.577), np.float64(0.702)], 'AP': 0.054, 'prec_top1': 0.115, 'prec_top5': 0.078}

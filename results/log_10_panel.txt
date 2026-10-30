@@ -1,0 +1,322 @@
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:37: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[:,k-4:k],axis=1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:59: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  k=q-q0; v=A.iloc[:,k-4:k].mean(1)
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:65: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  vprev=A.iloc[:,k-8:k-4].mean(1); tprev=pd.Series(vprev.values,index=mk).groupby(level=0).sum()
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/10_panel.py:75: RuntimeWarning: Mean of empty slice
+  k=q-q0; v=np.nanmean(RX[:,k-4:k],axis=1); df=pd.DataFrame({"lab":lab,"v":v,"ann":annq})
+rows 473175 products 25427 origins 40 label rate y_ann4 0.0431 y_collapse 0.0668
+events (announcements within panel): 5947

@@ -1,0 +1,54 @@
+year 2013 1409183
+year 2014 1510578
+year 2015 1606600
+year 2016 1677202
+year 2017 1755394
+year 2018 1805647
+year 2019 1843090
+year 2020 1856710
+year 2021 1910126
+year 2022 1962212
+year 2023 2018603
+year 2024 1996875
+year 2025 1963038
+chunk 0
+chunk 400
+chunk 800
+chunk 1200
+chunk 1600
+chunk 2000
+chunk 2400
+exits samelab share of loss replaced -0.044 [-0.089, -0.014]
+exits inc share of loss replaced 0.827 [0.713, 0.911]
+exits ent_state share of loss replaced 0.016 [-0.003, 0.033]
+exits ent_new share of loss replaced 0.105 [0.027, 0.193]
+exits dlp_mol {'est': 0.012, 'ci': [-0.164, 0.186], 'cells': 88147, 'events': 2310}
+exits dlp_inc {'est': 0.163, 'ci': [-0.033, 0.323], 'cells': 85210, 'events': 2182}
+exits dlp_inc_pre-2 {'est': 0.053, 'ci': [-0.059, 0.183], 'cells': 86077, 'events': 2202}
+exits dlp_inc_pre-1 {'est': 0.062, 'ci': [-0.086, 0.188], 'cells': 85650, 'events': 2195}
+year 2013 1059108
+year 2014 1143479
+year 2015 1226109
+year 2016 1284243
+year 2017 1350438
+year 2018 1399101
+year 2019 1441960
+year 2020 1466596
+year 2021 1518455
+year 2022 1568802
+year 2023 1630108
+year 2024 1632329
+year 2025 1625537
+chunk 0
+chunk 400
+chunk 800
+chunk 1200
+recalls samelab share of loss replaced -0.019 [-0.043, -0.004]
+recalls inc share of loss replaced 0.939 [0.824, 1.094]
+recalls ent_state share of loss replaced 0.014 [0.0, 0.028]
+recalls ent_new share of loss replaced 0.031 [-0.004, 0.089]
+recalls dlp_mol {'est': 0.266, 'ci': [-0.093, 0.583], 'cells': 49545, 'events': 1058}
+recalls dlp_inc {'est': 0.12, 'ci': [-0.222, 0.457], 'cells': 45283, 'events': 973}
+recalls dlp_inc_pre-2 {'est': -0.012, 'ci': [-0.088, 0.069], 'cells': 45662, 'events': 978}
+recalls dlp_inc_pre-1 {'est': 0.025, 'ci': [-0.086, 0.123], 'cells': 45681, 'events': 983}
+DONE

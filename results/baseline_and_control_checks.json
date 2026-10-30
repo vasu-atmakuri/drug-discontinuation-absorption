@@ -1,0 +1,199 @@
+{
+ "attrition_with_units": [
+  {
+   "step": "Terminated products in MDRP",
+   "products": 18451,
+   "event_molecules": null
+  },
+  {
+   "step": "With molecule key and full outcome window",
+   "products": 8154,
+   "event_molecules": null
+  },
+  {
+   "step": "Classified as true exits",
+   "products": 6977,
+   "event_molecules": null
+  },
+  {
+   "step": "Event-molecules with >=100 Rx per quarter at baseline (all terminations)",
+   "products": 5252,
+   "event_molecules": 3081
+  },
+  {
+   "step": "Event-molecules in which every terminated product is a true exit",
+   "products": 4300,
+   "event_molecules": 2509
+  },
+  {
+   "step": "With absorption cells",
+   "products": 4251,
+   "event_molecules": 2461
+  },
+  {
+   "step": "In estimation (>=3 states, trimmed)",
+   "products": 4135,
+   "event_molecules": 2357
+  }
+ ],
+ "controls": {
+  "none_same_sample": {
+   "unreplaced": 0.111,
+   "ci": [
+    0.04,
+    0.187
+   ],
+   "first_stage": -0.958,
+   "F": 3341.6,
+   "reduced_form": -0.107,
+   "rf_ci": [
+    -0.179,
+    -0.038
+   ],
+   "cells": 88282,
+   "events": 2297,
+   "clusters": 2297
+  },
+  "managed_care_share": {
+   "unreplaced": 0.113,
+   "ci": [
+    0.039,
+    0.19
+   ],
+   "first_stage": -0.958,
+   "F": 3334.1,
+   "reduced_form": -0.108,
+   "rf_ci": [
+    -0.181,
+    -0.037
+   ],
+   "cells": 88280,
+   "events": 2297,
+   "clusters": 2297
+  },
+  "prior_state_growth": {
+   "unreplaced": 0.111,
+   "ci": [
+    0.039,
+    0.186
+   ],
+   "first_stage": -0.958,
+   "F": 3341.6,
+   "reduced_form": -0.106,
+   "rf_ci": [
+    -0.179,
+    -0.037
+   ],
+   "cells": 88280,
+   "events": 2297,
+   "clusters": 2297
+  },
+  "post_period_state_change": {
+   "unreplaced": 0.132,
+   "ci": [
+    0.058,
+    0.195
+   ],
+   "first_stage": -0.958,
+   "F": 3385.5,
+   "reduced_form": -0.127,
+   "rf_ci": [
+    -0.187,
+    -0.056
+   ],
+   "cells": 88281,
+   "events": 2297,
+   "clusters": 2297
+  },
+  "pre_period_only": {
+   "unreplaced": 0.112,
+   "ci": [
+    0.038,
+    0.189
+   ],
+   "first_stage": -0.958,
+   "F": 3333.4,
+   "reduced_form": -0.108,
+   "rf_ci": [
+    -0.181,
+    -0.036
+   ],
+   "cells": 88280,
+   "events": 2297,
+   "clusters": 2297
+  },
+  "all_three": {
+   "unreplaced": 0.132,
+   "ci": [
+    0.058,
+    0.195
+   ],
+   "first_stage": -0.958,
+   "F": 3375.0,
+   "reduced_form": -0.127,
+   "rf_ci": [
+    -0.186,
+    -0.056
+   ],
+   "cells": 88281,
+   "events": 2297,
+   "clusters": 2297
+  }
+ },
+ "post_control_within_event_correlation": {
+  "dmol": 0.62,
+  "down": 0.01,
+  "z": 0.008
+ },
+ "share_of_loss_before_main_baseline": 0.065,
+ "own_product_national_change_minus12_to_minus8": -0.057,
+ "early_window_unreplaced": {
+  "unreplaced": 0.029,
+  "ci": [
+   -0.055,
+   0.15
+  ],
+  "first_stage": -1.082,
+  "F": 407.4,
+  "reduced_form": -0.032,
+  "rf_ci": [
+   -0.155,
+   0.063
+  ],
+  "cells": 80451,
+  "events": 2105,
+  "clusters": 2105
+ },
+ "baselines_identical_cells": {
+  "cells": 78901,
+  "events": 2068,
+  "baseline_minus8_to_minus5": {
+   "est": 0.10400000214576721,
+   "ci": [
+    0.04,
+    0.165
+   ]
+  },
+  "baseline_minus12_to_minus9": {
+   "est": 0.06199999898672104,
+   "ci": [
+    -0.005,
+    0.15
+   ]
+  },
+  "difference": {
+   "est": 0.041999999433755875,
+   "ci": [
+    -0.037,
+    0.105
+   ]
+  },
+  "pretrend_molecule_change_minus12_to_minus8_on_main_exposure": {
+   "est": 0.01899999938905239,
+   "ci": [
+    -0.05,
+    0.084
+   ]
+  }
+ }
+}

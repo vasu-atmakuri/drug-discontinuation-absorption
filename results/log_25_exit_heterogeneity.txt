@@ -1,0 +1,10 @@
+price_low_tercile {'unreplaced': -0.002, 'ci': [-0.154, 0.122], 'first_stage': -1.003, 'F': 6717.3, 'reduced_form': 0.002, 'rf_ci': [-0.121, 0.154], 'cells': 25800, 'events': 651, 'clusters': 651}
+price_mid_tercile {'unreplaced': -0.06, 'ci': [-0.193, 0.095], 'first_stage': -0.967, 'F': 6915.7, 'reduced_form': 0.058, 'rf_ci': [-0.091, 0.186], 'cells': 20163, 'events': 597, 'clusters': 597}
+price_high_tercile {'unreplaced': 0.212, 'ci': [0.129, 0.405], 'first_stage': -0.933, 'F': 985.7, 'reduced_form': -0.197, 'rf_ci': [-0.399, -0.119], 'cells': 27279, 'events': 654, 'clusters': 654}
+generic_below_median_price {'unreplaced': -0.066, 'ci': [-0.168, 0.026], 'first_stage': -0.999, 'F': 9506.6, 'reduced_form': 0.066, 'rf_ci': [-0.026, 0.168], 'cells': 28573, 'events': 714, 'clusters': 714}
+generic_at_or_above_median_price {'unreplaced': 0.182, 'ci': [0.079, 0.285], 'first_stage': -0.975, 'F': 1888.8, 'reduced_form': -0.177, 'rf_ci': [-0.289, -0.078], 'cells': 28843, 'events': 738, 'clusters': 738}
+no_exact_substitute {'unreplaced': 0.218, 'ci': [-0.161, 0.433], 'first_stage': -0.856, 'F': 95.2, 'reduced_form': -0.187, 'rf_ci': [-0.392, 0.113], 'cells': 9339, 'events': 308, 'clusters': 308}
+one_two_exact_substitutes {'unreplaced': 0.142, 'ci': [0.041, 0.389], 'first_stage': -0.924, 'F': 580.7, 'reduced_form': -0.131, 'rf_ci': [-0.384, -0.04], 'cells': 11992, 'events': 349, 'clusters': 349}
+three_plus_exact_substitutes {'unreplaced': -0.016, 'ci': [-0.117, 0.076], 'first_stage': -0.983, 'F': 4988.2, 'reduced_form': 0.016, 'rf_ci': [-0.074, 0.115], 'cells': 52384, 'events': 1212, 'clusters': 1212}
+generic_N {'unreplaced': 0.042, 'ci': [-0.034, 0.123], 'first_stage': -0.989, 'F': 6946.8, 'reduced_form': -0.042, 'rf_ci': [-0.121, 0.034], 'cells': 57416, 'events': 1452, 'clusters': 1452}
+brand_S_or_I {'unreplaced': 0.167, 'ci': [0.026, 0.426], 'first_stage': -0.917, 'F': 1193.3, 'reduced_form': -0.153, 'rf_ci': [-0.411, -0.025], 'cells': 15826, 'events': 450, 'clusters': 450}

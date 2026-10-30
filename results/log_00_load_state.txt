@@ -1,0 +1,13 @@
+/st2013.csv.gz 2811325
+/st2014.csv.gz 2951258
+/st2015.csv.gz 3129845
+/st2016.csv.gz 3250772
+/st2017.csv.gz 3340603
+/st2018.csv.gz 3400455
+/st2019.csv.gz 3467278
+/st2020.csv.gz 3437494
+/st2021.csv.gz 3528028
+/st2022.csv.gz 3626663
+/st2023.csv.gz 3727557
+/st2024.csv.gz 3737486
+/st2025.csv.gz 3740208

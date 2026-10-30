@@ -1,0 +1,14 @@
+2023Q1 {'states': 52, 'rows': 947993, 'rx': 201490240.0, 'rx_vs_year_before': 1.1239999532699585}
+2023Q2 {'states': 52, 'rows': 929771, 'rx': 195343904.0, 'rx_vs_year_before': 1.031000018119812}
+2023Q3 {'states': 52, 'rows': 923951, 'rx': 191379968.0, 'rx_vs_year_before': 0.9900000095367432}
+2023Q4 {'states': 52, 'rows': 925842, 'rx': 187324576.0, 'rx_vs_year_before': 0.9559999704360962}
+2024Q1 {'states': 52, 'rows': 933442, 'rx': 186799504.0, 'rx_vs_year_before': 0.9269999861717224}
+2024Q2 {'states': 52, 'rows': 934194, 'rx': 178851296.0, 'rx_vs_year_before': 0.9160000085830688}
+2024Q3 {'states': 52, 'rows': 937354, 'rx': 181593968.0, 'rx_vs_year_before': 0.9490000009536743}
+2024Q4 {'states': 52, 'rows': 932496, 'rx': 181341808.0, 'rx_vs_year_before': 0.9679999947547913}
+2025Q1 {'states': 52, 'rows': 938156, 'rx': 182804192.0, 'rx_vs_year_before': 0.9789999723434448}
+2025Q2 {'states': 52, 'rows': 934341, 'rx': 176310496.0, 'rx_vs_year_before': 0.9860000014305115}
+2025Q3 {'states': 52, 'rows': 934921, 'rx': 179270000.0, 'rx_vs_year_before': 0.9869999885559082}
+2025Q4 {'states': 52, 'rows': 932790, 'rx': 178169232.0, 'rx_vs_year_before': 0.9829999804496765}
+exit recording quarters ['2015Q1', '2025Q2'] | recall quarters ['2015Q1', '2025Q2']
+DONE

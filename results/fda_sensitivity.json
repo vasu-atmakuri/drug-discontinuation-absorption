@@ -1,0 +1,56 @@
+{
+ "fda_positives": 85,
+ "fda_labelers": 35,
+ "gb_seeds": {
+  "0": {
+   "fda": 0.461,
+   "mdrp": 0.639
+  },
+  "1": {
+   "fda": 0.465,
+   "mdrp": 0.64
+  },
+  "2": {
+   "fda": 0.45,
+   "mdrp": 0.64
+  },
+  "3": {
+   "fda": 0.469,
+   "mdrp": 0.637
+  },
+  "4": {
+   "fda": 0.461,
+   "mdrp": 0.638
+  }
+ },
+ "logistic": {
+  "fda": 0.608,
+  "mdrp": 0.74
+ },
+ "single_feature_fda_auc_low_is_risk": {
+  "log_price_rx": 0.36,
+  "trend": 0.588,
+  "yoy": 0.606,
+  "log_rx": 0.645,
+  "age": 0.381,
+  "hhi": 0.496
+ },
+ "fda_positives_by_unit": {
+  "TAB": 29,
+  "ML": 28,
+  "EA": 14,
+  "GM": 7,
+  "CAP": 7
+ },
+ "all_by_unit_share": {
+  "TAB": 0.482,
+  "ML": 0.237,
+  "CAP": 0.143,
+  "EA": 0.064,
+  "GM": 0.056,
+  "TDP": 0.013,
+  "SUP": 0.002,
+  "U": 0.001,
+  "AHF": 0.0
+ }
+}

@@ -1,0 +1,36 @@
+exit event-molecules 3081 products 5252 median national depth 0.928
+2013
+2014
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+2024
+2025
+chunk 0
+chunk 150
+chunk 300
+chunk 450
+chunk 600
+chunk 750
+chunk 900
+chunk 1050
+chunk 1200
+chunk 1350
+chunk 1500
+chunk 1650
+chunk 1800
+chunk 1950
+chunk 2100
+chunk 2250
+chunk 2400
+chunk 2550
+chunk 2700
+chunk 2850
+chunk 3000
+done

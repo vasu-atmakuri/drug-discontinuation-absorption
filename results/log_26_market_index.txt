@@ -1,0 +1,9 @@
+8073 77909
+8077 78636
+8081 80404
+8085 81747
+8089 82314
+8093 84490
+within molecule-year, slope of state molecule change on AE: -0.084 [-0.165 -0.033]  (cells 247790, molecules 1696)
+within molecule-year, slope of state molecule change on EL: -0.140 [-0.418  0.236]  (cells 247790, molecules 1696)
+top-decile predicted exposure vs rest (within molecule-year): 0.0010 [-0.0047  0.0077]

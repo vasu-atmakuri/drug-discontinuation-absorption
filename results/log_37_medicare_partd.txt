@@ -1,0 +1,28 @@
+Part D 2013 101418
+Part D 2014 102101
+Part D 2015 103471
+Part D 2016 104016
+Part D 2017 105063
+Part D 2018 107362
+Part D 2019 108729
+Part D 2020 109179
+Part D 2021 108631
+Part D 2022 109059
+Part D 2023 109605
+Part D 2024 111263
+exits_match {'cells_with_partd': 75164, 'events': 2029, 'cells_in_medicaid': 91129, 'events_in_medicaid': 2461}
+exits_reduced_form {'est': -0.006, 'ci': [-0.023, 0.011], 'cells': 74987, 'events': 1939}
+exits_reduced_form_small_market {'est': -0.001, 'ci': [-0.021, 0.018], 'cells': 35985, 'events': 1742}
+exits_reduced_form_large_market {'est': -0.007, 'ci': [-0.031, 0.017], 'cells': 38438, 'events': 1328}
+exits_placebo {'est': 0.001, 'ci': [-0.015, 0.015], 'cells': 70751, 'events': 1838}
+exits_medicaid_annual_ingredient_same_cells {'est': -0.045, 'ci': [-0.102, 0.014], 'cells': 74876, 'events': 1939}
+exits_medicaid_annual_ingredient_same_cells_small_market {'est': -0.024, 'ci': [-0.107, 0.091], 'cells': 35882, 'events': 1741}
+recalls_match {'cells_with_partd': 39293, 'events': 1028, 'cells_in_medicaid': 50213, 'events_in_medicaid': 1310}
+recalls_reduced_form {'est': -0.007, 'ci': [-0.027, 0.01], 'cells': 39196, 'events': 848}
+recalls_reduced_form_small_market {'est': 0.001, 'ci': [-0.014, 0.019], 'cells': 18516, 'events': 748}
+recalls_reduced_form_large_market {'est': -0.009, 'ci': [-0.036, 0.018], 'cells': 20376, 'events': 614}
+recalls_placebo {'est': -0.009, 'ci': [-0.023, 0.003], 'cells': 39675, 'events': 855}
+recalls_medicaid_annual_ingredient_same_cells {'est': 0.017, 'ci': [-0.043, 0.076], 'cells': 39166, 'events': 848}
+recalls_medicaid_annual_ingredient_same_cells_small_market {'est': 0.045, 'ci': [-0.028, 0.096], 'cells': 18497, 'events': 748}
+{'exits_medicaid_annual_ingredient_same_cells': {'est': -0.045, 'ci': [-0.102, 0.014], 'cells': 74876, 'events': 1939}, 'exits_medicaid_annual_ingredient_same_cells_small_market': {'est': -0.024, 'ci': [-0.107, 0.091], 'cells': 35882, 'events': 1741}, 'exits_medicaid_reduced_form_same_events': {'est': -0.095, 'ci': [-0.157, -0.041], 'cells': 77599, 'events': 1963}, 'recalls_medicaid_annual_ingredient_same_cells': {'est': 0.017, 'ci': [-0.043, 0.076], 'cells': 39166, 'events': 848}, 'recalls_medicaid_annual_ingredient_same_cells_small_market': {'est': 0.045, 'ci': [-0.028, 0.096], 'cells': 18497, 'events': 748}, 'recalls_medicaid_reduced_form_same_events': {'est': -0.039, 'ci': [-0.122, 0.081], 'cells': 40633, 'events': 856}, 'recalls_medicaid_reduced_form_same_events_small': {'est': -0.158, 'ci': [-0.372, 0.015], 'cells': 19690, 'events': 767}}
+DONE

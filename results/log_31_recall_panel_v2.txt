@@ -1,0 +1,30 @@
+ingredients with EPC class: 1821 distinct classes: 743
+event-molecules with class: 0.939
+2013
+2014
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+2024
+2025
+chunk 0
+chunk 100
+chunk 200
+chunk 300
+chunk 400
+chunk 500
+chunk 600
+chunk 700
+chunk 800
+chunk 900
+chunk 1000
+chunk 1100
+chunk 1200
+chunk 1300
+done

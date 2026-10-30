@@ -1,0 +1,4 @@
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/11_true_exit.py:18: RuntimeWarning: Mean of empty slice
+  base=np.nanmean(RX[row.i,max(k-8,0):max(k-4,1)])
+announced products with molecule key and full window: 8154 true exits share: 0.856
+panel: y_exit4 rate 0.0311  y_repl4 rate 0.0032  unknown 0.0089

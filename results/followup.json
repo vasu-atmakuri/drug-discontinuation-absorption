@@ -1,0 +1,616 @@
+{
+ "exits_state_slopes": {
+  "AK": {
+   "slope": -0.172,
+   "info": 4930.16,
+   "cells": 1336
+  },
+  "AL": {
+   "slope": -0.229,
+   "info": 13551.32,
+   "cells": 1788
+  },
+  "AR": {
+   "slope": -0.034,
+   "info": 14917.11,
+   "cells": 1574
+  },
+  "AZ": {
+   "slope": 0.065,
+   "info": 42863.28,
+   "cells": 1980
+  },
+  "CA": {
+   "slope": -0.175,
+   "info": 134928.7,
+   "cells": 2277
+  },
+  "CO": {
+   "slope": -0.045,
+   "info": 45441.27,
+   "cells": 1835
+  },
+  "CT": {
+   "slope": -0.057,
+   "info": 40428.2,
+   "cells": 1941
+  },
+  "DC": {
+   "slope": 0.007,
+   "info": 11324.35,
+   "cells": 1402
+  },
+  "DE": {
+   "slope": 0.256,
+   "info": 11278.36,
+   "cells": 1528
+  },
+  "FL": {
+   "slope": -0.135,
+   "info": 173260.52,
+   "cells": 2045
+  },
+  "GA": {
+   "slope": -0.19,
+   "info": 24276.47,
+   "cells": 1966
+  },
+  "HI": {
+   "slope": 0.058,
+   "info": 13912.4,
+   "cells": 1581
+  },
+  "IA": {
+   "slope": -0.056,
+   "info": 17651.21,
+   "cells": 1716
+  },
+  "ID": {
+   "slope": 0.371,
+   "info": 6696.91,
+   "cells": 1498
+  },
+  "IL": {
+   "slope": -0.116,
+   "info": 95384.55,
+   "cells": 2046
+  },
+  "IN": {
+   "slope": -0.184,
+   "info": 44623.86,
+   "cells": 2074
+  },
+  "KS": {
+   "slope": -0.323,
+   "info": 6291.64,
+   "cells": 1656
+  },
+  "KY": {
+   "slope": -0.012,
+   "info": 22638.06,
+   "cells": 1993
+  },
+  "LA": {
+   "slope": 0.177,
+   "info": 31296.76,
+   "cells": 1953
+  },
+  "MA": {
+   "slope": -0.011,
+   "info": 68037.18,
+   "cells": 2039
+  },
+  "MD": {
+   "slope": -0.298,
+   "info": 26241.53,
+   "cells": 1993
+  },
+  "ME": {
+   "slope": -0.235,
+   "info": 8948.17,
+   "cells": 1454
+  },
+  "MI": {
+   "slope": -0.292,
+   "info": 65936.73,
+   "cells": 2021
+  },
+  "MN": {
+   "slope": 0.08,
+   "info": 18929.55,
+   "cells": 1965
+  },
+  "MO": {
+   "slope": -0.128,
+   "info": 48169.48,
+   "cells": 1954
+  },
+  "MS": {
+   "slope": -0.137,
+   "info": 10242.11,
+   "cells": 1636
+  },
+  "MT": {
+   "slope": -0.251,
+   "info": 7200.85,
+   "cells": 1424
+  },
+  "NC": {
+   "slope": -0.192,
+   "info": 28851.37,
+   "cells": 1954
+  },
+  "ND": {
+   "slope": -0.002,
+   "info": 4365.05,
+   "cells": 1155
+  },
+  "NE": {
+   "slope": -0.082,
+   "info": 16178.59,
+   "cells": 1599
+  },
+  "NH": {
+   "slope": -0.724,
+   "info": 4377.3,
+   "cells": 1444
+  },
+  "NJ": {
+   "slope": -0.063,
+   "info": 28701.25,
+   "cells": 2128
+  },
+  "NM": {
+   "slope": -0.271,
+   "info": 25260.18,
+   "cells": 1671
+  },
+  "NV": {
+   "slope": -0.136,
+   "info": 14725.43,
+   "cells": 1787
+  },
+  "NY": {
+   "slope": -0.342,
+   "info": 117413.42,
+   "cells": 2269
+  },
+  "OH": {
+   "slope": 0.422,
+   "info": 40831.09,
+   "cells": 2209
+  },
+  "OK": {
+   "slope": -0.001,
+   "info": 12298.11,
+   "cells": 1654
+  },
+  "OR": {
+   "slope": -0.056,
+   "info": 22248.34,
+   "cells": 1837
+  },
+  "PA": {
+   "slope": -0.06,
+   "info": 64722.0,
+   "cells": 2185
+  },
+  "PR": {
+   "slope": 2.895,
+   "info": 7921.17,
+   "cells": 121
+  },
+  "RI": {
+   "slope": -0.199,
+   "info": 17478.09,
+   "cells": 1552
+  },
+  "SC": {
+   "slope": -0.246,
+   "info": 15836.77,
+   "cells": 1756
+  },
+  "SD": {
+   "slope": 0.06,
+   "info": 2669.21,
+   "cells": 1172
+  },
+  "TN": {
+   "slope": -0.072,
+   "info": 43645.76,
+   "cells": 1892
+  },
+  "TX": {
+   "slope": -0.092,
+   "info": 100953.94,
+   "cells": 2168
+  },
+  "UT": {
+   "slope": -0.148,
+   "info": 4740.86,
+   "cells": 1594
+  },
+  "VA": {
+   "slope": 0.231,
+   "info": 19194.42,
+   "cells": 2053
+  },
+  "VT": {
+   "slope": -0.103,
+   "info": 5975.6,
+   "cells": 1263
+  },
+  "WA": {
+   "slope": -0.302,
+   "info": 36917.09,
+   "cells": 1950
+  },
+  "WI": {
+   "slope": 0.092,
+   "info": 50162.09,
+   "cells": 1914
+  },
+  "WV": {
+   "slope": -0.042,
+   "info": 33017.38,
+   "cells": 1776
+  },
+  "WY": {
+   "slope": -0.196,
+   "info": 1169.96,
+   "cells": 947
+  }
+ },
+ "exits_split_half": {
+  "corr_mean": 0.532,
+  "corr_ci": [
+   -0.716,
+   0.831
+  ],
+  "weighted_corr_mean": 0.354,
+  "weighted_corr_ci": [
+   -0.096,
+   0.654
+  ]
+ },
+ "exits_top3_influential_states": [
+  "NY",
+  "OH",
+  "PR"
+ ],
+ "exits_variance_all": 0.06518,
+ "exits_variance_without_top3": 0.01523,
+ "recalls_state_slopes": {
+  "AK": {
+   "slope": 0.021,
+   "info": 905.87,
+   "cells": 786
+  },
+  "AL": {
+   "slope": 0.116,
+   "info": 2087.68,
+   "cells": 988
+  },
+  "AR": {
+   "slope": -0.254,
+   "info": 3570.71,
+   "cells": 868
+  },
+  "AZ": {
+   "slope": 0.071,
+   "info": 10218.33,
+   "cells": 1063
+  },
+  "CA": {
+   "slope": -0.022,
+   "info": 34334.89,
+   "cells": 1249
+  },
+  "CO": {
+   "slope": -0.149,
+   "info": 3212.05,
+   "cells": 1033
+  },
+  "CT": {
+   "slope": -0.182,
+   "info": 9040.96,
+   "cells": 1075
+  },
+  "DC": {
+   "slope": -0.154,
+   "info": 4284.98,
+   "cells": 780
+  },
+  "DE": {
+   "slope": -0.107,
+   "info": 1980.67,
+   "cells": 863
+  },
+  "FL": {
+   "slope": -0.018,
+   "info": 22391.82,
+   "cells": 1137
+  },
+  "GA": {
+   "slope": -0.077,
+   "info": 5490.26,
+   "cells": 1056
+  },
+  "HI": {
+   "slope": -0.15,
+   "info": 4073.44,
+   "cells": 861
+  },
+  "IA": {
+   "slope": 0.319,
+   "info": 4948.03,
+   "cells": 948
+  },
+  "ID": {
+   "slope": 0.239,
+   "info": 1548.18,
+   "cells": 862
+  },
+  "IL": {
+   "slope": -0.247,
+   "info": 9920.21,
+   "cells": 1121
+  },
+  "IN": {
+   "slope": -0.106,
+   "info": 16046.91,
+   "cells": 1113
+  },
+  "KS": {
+   "slope": -1.122,
+   "info": 1157.65,
+   "cells": 935
+  },
+  "KY": {
+   "slope": 0.291,
+   "info": 4767.63,
+   "cells": 1095
+  },
+  "LA": {
+   "slope": 0.083,
+   "info": 8614.97,
+   "cells": 1059
+  },
+  "MA": {
+   "slope": -0.069,
+   "info": 22061.85,
+   "cells": 1121
+  },
+  "MD": {
+   "slope": 0.011,
+   "info": 7561.46,
+   "cells": 1094
+  },
+  "ME": {
+   "slope": 0.01,
+   "info": 1011.17,
+   "cells": 806
+  },
+  "MI": {
+   "slope": -0.008,
+   "info": 6711.52,
+   "cells": 1095
+  },
+  "MN": {
+   "slope": -0.475,
+   "info": 3441.57,
+   "cells": 1064
+  },
+  "MO": {
+   "slope": -0.266,
+   "info": 3240.08,
+   "cells": 1063
+  },
+  "MS": {
+   "slope": -0.061,
+   "info": 1651.0,
+   "cells": 880
+  },
+  "MT": {
+   "slope": -0.066,
+   "info": 1303.38,
+   "cells": 845
+  },
+  "NC": {
+   "slope": 0.484,
+   "info": 5347.31,
+   "cells": 1094
+  },
+  "ND": {
+   "slope": -0.07,
+   "info": 682.72,
+   "cells": 670
+  },
+  "NE": {
+   "slope": -0.126,
+   "info": 1495.21,
+   "cells": 882
+  },
+  "NH": {
+   "slope": 0.442,
+   "info": 889.37,
+   "cells": 826
+  },
+  "NJ": {
+   "slope": 0.136,
+   "info": 10016.26,
+   "cells": 1158
+  },
+  "NM": {
+   "slope": 0.015,
+   "info": 4284.65,
+   "cells": 933
+  },
+  "NV": {
+   "slope": 0.118,
+   "info": 4342.67,
+   "cells": 992
+  },
+  "NY": {
+   "slope": -0.395,
+   "info": 28323.26,
+   "cells": 1226
+  },
+  "OH": {
+   "slope": -0.01,
+   "info": 8398.38,
+   "cells": 1205
+  },
+  "OK": {
+   "slope": -0.274,
+   "info": 2992.81,
+   "cells": 900
+  },
+  "OR": {
+   "slope": -0.113,
+   "info": 5037.49,
+   "cells": 1019
+  },
+  "PA": {
+   "slope": -0.087,
+   "info": 14935.85,
+   "cells": 1182
+  },
+  "PR": {
+   "slope": 0.121,
+   "info": 9397.63,
+   "cells": 139
+  },
+  "RI": {
+   "slope": -0.202,
+   "info": 7291.1,
+   "cells": 839
+  },
+  "SC": {
+   "slope": -0.004,
+   "info": 7050.11,
+   "cells": 963
+  },
+  "SD": {
+   "slope": -0.432,
+   "info": 502.73,
+   "cells": 681
+  },
+  "TN": {
+   "slope": 0.112,
+   "info": 5110.83,
+   "cells": 1051
+  },
+  "TX": {
+   "slope": 0.247,
+   "info": 11927.12,
+   "cells": 1151
+  },
+  "UT": {
+   "slope": -0.047,
+   "info": 1331.01,
+   "cells": 891
+  },
+  "VA": {
+   "slope": 0.462,
+   "info": 10409.32,
+   "cells": 1123
+  },
+  "VT": {
+   "slope": 0.221,
+   "info": 766.96,
+   "cells": 723
+  },
+  "WA": {
+   "slope": 0.108,
+   "info": 8525.49,
+   "cells": 1062
+  },
+  "WI": {
+   "slope": 0.032,
+   "info": 6576.02,
+   "cells": 1022
+  },
+  "WV": {
+   "slope": 0.41,
+   "info": 1830.19,
+   "cells": 971
+  },
+  "WY": {
+   "slope": -0.136,
+   "info": 256.68,
+   "cells": 531
+  }
+ },
+ "recalls_split_half": {
+  "corr_mean": -0.135,
+  "corr_ci": [
+   -0.378,
+   0.193
+  ],
+  "weighted_corr_mean": -0.155,
+  "weighted_corr_ci": [
+   -0.476,
+   0.175
+  ]
+ },
+ "recalls_top3_influential_states": [
+  "NC",
+  "VA",
+  "NY"
+ ],
+ "recalls_variance_all": 0.04412,
+ "recalls_variance_without_top3": 0.02543,
+ "recall_market_median_rx": 1561.8,
+ "recall_markets_below_median": {
+  "unreplaced": 0.182,
+  "ci": [
+   0.011,
+   0.401
+  ],
+  "first_stage": -0.835,
+  "F": 623.1,
+  "reduced_form": -0.152,
+  "rf_ci": [
+   -0.335,
+   -0.009
+  ],
+  "cells": 24852,
+  "events": 1148,
+  "clusters": 960
+ },
+ "recall_markets_at_or_above_median": {
+  "unreplaced": 0.035,
+  "ci": [
+   -0.102,
+   0.144
+  ],
+  "first_stage": -0.83,
+  "F": 298.8,
+  "reduced_form": -0.029,
+  "rf_ci": [
+   -0.125,
+   0.081
+  ],
+  "cells": 24885,
+  "events": 854,
+  "clusters": 757
+ },
+ "recall_unweighted_state_clusters": {
+  "unreplaced": 0.163,
+  "ci": [
+   0.077,
+   0.233
+  ],
+  "first_stage": -0.828,
+  "F": 865.8,
+  "reduced_form": -0.135,
+  "rf_ci": [
+   -0.199,
+   -0.063
+  ],
+  "cells": 50094,
+  "events": 1267,
+  "clusters": 52
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "slope_on_actual_exit_share": {
+  "est": -0.084,
+  "ci": [
+   -0.165,
+   -0.033
+  ],
+  "cells": 247790,
+  "molecules": 1696
+ },
+ "slope_on_predicted_exit_share": {
+  "est": -0.14,
+  "ci": [
+   -0.418,
+   0.236
+  ],
+  "cells": 247790,
+  "molecules": 1696
+ },
+ "top_decile_predicted_exposure": {
+  "est": 0.001,
+  "ci": [
+   -0.0047,
+   0.0077
+  ]
+ }
+}

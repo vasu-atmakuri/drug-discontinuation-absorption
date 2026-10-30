@@ -1,0 +1,20 @@
+{'step': 'Terminated products in MDRP', 'products': 18451, 'event_molecules': None}
+{'step': 'With molecule key and full outcome window', 'products': 8154, 'event_molecules': None}
+{'step': 'Classified as true exits', 'products': 6977, 'event_molecules': None}
+{'step': 'Event-molecules with >=100 Rx per quarter at baseline (all terminations)', 'products': 5252, 'event_molecules': 3081}
+{'step': 'Event-molecules in which every terminated product is a true exit', 'products': 4300, 'event_molecules': 2509}
+{'step': 'With absorption cells', 'products': 4251, 'event_molecules': 2461}
+{'step': 'In estimation (>=3 states, trimmed)', 'products': 4135, 'event_molecules': 2357}
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/48_baseline_and_control_checks.py:37: RuntimeWarning: Mean of empty slice
+  def m(col,ks): return np.nanmean(np.column_stack([S[col].reindex(list(zip(st,tq+k))).values for k in ks]),axis=1)
+controls none_same_sample {'unreplaced': 0.111, 'ci': [0.04, 0.187], 'F': 3341.6, 'events': 2297, 'cells': 88282}
+controls managed_care_share {'unreplaced': 0.113, 'ci': [0.039, 0.19], 'F': 3334.1, 'events': 2297, 'cells': 88280}
+controls prior_state_growth {'unreplaced': 0.111, 'ci': [0.039, 0.186], 'F': 3341.6, 'events': 2297, 'cells': 88280}
+controls post_period_state_change {'unreplaced': 0.132, 'ci': [0.058, 0.195], 'F': 3385.5, 'events': 2297, 'cells': 88281}
+controls pre_period_only {'unreplaced': 0.112, 'ci': [0.038, 0.189], 'F': 3333.4, 'events': 2297, 'cells': 88280}
+controls all_three {'unreplaced': 0.132, 'ci': [0.058, 0.195], 'F': 3375.0, 'events': 2297, 'cells': 88281}
+post-period control correlations {'dmol': 0.62, 'down': 0.01, 'z': 0.008}
+share of eventual loss before -8..-5 0.065 | own national change -12 to -8 -0.057
+early window unreplaced {'unreplaced': 0.029, 'ci': [-0.055, 0.15], 'F': 407.4, 'events': 2105, 'cells': 80451}
+baselines on identical cells {'cells': 78901, 'events': 2068, 'baseline_minus8_to_minus5': {'est': np.float32(0.104), 'ci': [0.04, 0.165]}, 'baseline_minus12_to_minus9': {'est': np.float32(0.062), 'ci': [-0.005, 0.15]}, 'difference': {'est': np.float32(0.042), 'ci': [-0.037, 0.105]}, 'pretrend_molecule_change_minus12_to_minus8_on_main_exposure': {'est': np.float32(0.019), 'ci': [-0.05, 0.084]}}
+DONE

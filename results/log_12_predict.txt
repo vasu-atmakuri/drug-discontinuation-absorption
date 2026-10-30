@@ -1,0 +1,62 @@
+rows 432641 positives 14693 rate 0.034
+== Rolling year-ahead (train on origins whose 4-quarter label window ends before the test year) ==
+test rows 319497 positives 9890 base rate 0.031
+trend only (LR)                  {'AUC': 0.636, 'AUC_ci': [0.61, 0.66], 'AP': 0.054, 'AP_ci': [0.043, 0.066], 'prec_top1': np.float64(0.059), 'prec_top5': np.float64(0.073), 'AUC_by_year': [0.65, 0.634, 0.668, 0.67, 0.648, 0.637, 0.694]}
+product (LR)                     {'AUC': 0.651, 'AUC_ci': [0.618, 0.678], 'AP': 0.053, 'AP_ci': [0.041, 0.067], 'prec_top1': np.float64(0.059), 'prec_top5': np.float64(0.071), 'AUC_by_year': [0.635, 0.636, 0.65, 0.678, 0.67, 0.65, 0.688]}
+product+market+labeler (LR)      {'AUC': 0.682, 'AUC_ci': [0.651, 0.708], 'AP': 0.063, 'AP_ci': [0.046, 0.077], 'prec_top1': np.float64(0.084), 'prec_top5': np.float64(0.088), 'AUC_by_year': [0.664, 0.658, 0.697, 0.725, 0.721, 0.672, 0.674]}
+product+market+labeler (GB)      {'AUC': 0.682, 'AUC_ci': [0.661, 0.703], 'AP': 0.063, 'AP_ci': [0.05, 0.076], 'prec_top1': np.float64(0.099), 'prec_top5': np.float64(0.086), 'AUC_by_year': [0.641, 0.635, 0.722, 0.715, 0.735, 0.69, 0.716]}
+market+labeler only (GB)         {'AUC': 0.612, 'AUC_ci': [0.584, 0.634], 'AP': 0.046, 'AP_ci': [0.035, 0.056], 'prec_top1': np.float64(0.061), 'prec_top5': np.float64(0.057), 'AUC_by_year': [0.591, 0.595, 0.625, 0.629, 0.698, 0.634, 0.607]}
+full without price (GB)          {'AUC': 0.663, 'AUC_ci': [0.638, 0.687], 'AP': 0.058, 'AP_ci': [0.047, 0.071], 'prec_top1': np.float64(0.087), 'prec_top5': np.float64(0.078), 'AUC_by_year': [0.614, 0.63, 0.706, 0.711, 0.723, 0.68, 0.699]}
+AUC gain full GB - trend: (0.045, 0.023, 0.071)
+calibration deciles:
+                                          p       y
+b                                                 
+(-0.00024300000000000005, 0.00724]  0.0050  0.0085
+(0.00724, 0.0104]                   0.0089  0.0124
+(0.0104, 0.0135]                    0.0119  0.0167
+(0.0135, 0.0169]                    0.0151  0.0198
+(0.0169, 0.0211]                    0.0189  0.0223
+(0.0211, 0.0265]                    0.0236  0.0245
+(0.0265, 0.034]                     0.0300  0.0324
+(0.034, 0.0458]                     0.0394  0.0409
+(0.0458, 0.0697]                    0.0559  0.0560
+(0.0697, 0.692]                     0.1135  0.0761
+lead announced next quarter 2742 0.721
+lead announced 2-4 quarters ahead 7148 0.667
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/12_predict.py:68: UserWarning: you are shuffling a 'ArrowStringArray' object which is not a subclass of 'Sequence'; `shuffle` is not guaranteed to behave correctly. E.g., non-numpy array/tensor objects with view semantics may contain duplicates after shuffling.
+  labs_u=F.lab.unique(); rng.shuffle(labs_u); fold={l:i%5 for i,l in enumerate(labs_u)}; F["fold"]=F.lab.map(fold)
+labeler-grouped CV AUC: 0.697
+collapse: 0.856 0.0658
+standardized LR coefficients (odds ratio per SD):
+ log_price_rx      0.734
+hhi               0.791
+yoy               0.849
+age               0.851
+log_rx            0.854
+cat_N             0.878
+log_lab_rx        0.911
+trend             0.917
+lab_recalls8      0.929
+mol_yoy           0.943
+last_drop         0.945
+log_price_unit    0.949
+log_mol_rx        0.952
+unit_EA           0.965
+mol_entries4      0.977
+unit_ML           0.980
+recalled8         0.991
+own_share         0.997
+mol_exits4        1.007
+log_n_sup         1.015
+unit_GM           1.028
+unit_CAP          1.029
+unit_TAB          1.037
+lab_exits4        1.060
+price_trend       1.062
+rel_price_unit    1.073
+cv                1.109
+cat_I             1.112
+cat_S             1.169
+lab_exits_rate    1.181
+lab_n             1.308
+DONE

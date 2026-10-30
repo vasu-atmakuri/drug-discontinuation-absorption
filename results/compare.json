@@ -1,0 +1,23 @@
+{
+ "exit_minus_recall": {
+  "est": 0.059,
+  "ci": [
+   -0.082,
+   0.212
+  ],
+  "exit": 0.095,
+  "recall": 0.035
+ },
+ "state_heterogeneity_exits": {
+  "states": 52,
+  "observed_variance": 0.06518,
+  "perm_mean": 0.03369,
+  "p": 0.0
+ },
+ "state_heterogeneity_recalls": {
+  "states": 52,
+  "observed_variance": 0.04412,
+  "perm_mean": 0.07902,
+  "p": 0.995
+ }
+}

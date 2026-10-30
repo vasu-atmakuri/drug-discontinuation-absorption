@@ -1,0 +1,13 @@
+lead (announcement to effective date, quarters): {'n': 18451, 'median': 3.0, 'share_negative': 0.127, 'share_zero': 0.177, 'share_1_2': 0.194, 'share_3_4': 0.234, 'share_over_4': 0.267, 'p10': -1.0, 'p90': 7.0} {'n': 6977, 'median': 3.0, 'share_negative': 0.096, 'share_zero': 0.166, 'share_1_2': 0.207, 'share_3_4': 0.245, 'share_over_4': 0.286, 'p10': 0.0, 'p90': 8.0}
+early warning all {'rows': 319497, 'base_rate': 0.031, 'AUC': 0.682, 'AP': 0.063}
+early warning not_declining_yoy_above_-10pct {'rows': 196912, 'base_rate': 0.0218, 'AUC': 0.652, 'AP': 0.039}
+early warning stable_or_growing_yoy_and_last_quarter {'rows': 162024, 'base_rate': 0.0182, 'AUC': 0.633, 'AP': 0.029}
+attrition {'terminated_products_in_mdrp': 18451, 'eligible_terminations_with_molecule_key_and_window': 8154, 'true_exits': 6977, 'exit_event_molecules_with_baseline_100rx': 3081, 'true_exit_event_molecules': 2509, 'with_absorption_cells': 2461, 'in_estimation': 2357}
+/Users/vasua/Research/Supply_Chain_Health_Care/work/drug_discontinuation_absorption/pipeline/47_identification_checks.py:53: RuntimeWarning: Mean of empty slice
+  def m(col,ks): return np.nanmean(np.column_stack([S[col].reindex(list(zip(st,tq+k))).values for k in ks]),axis=1)
+balance (SD change in exposure or share per SD of covariate, within event) {'z_on_mco0': {'standardized': -0.0151, 'ci': [-0.0418, 0.0066]}, 'z_on_state_growth_pre': {'standardized': -0.003, 'ci': [-0.0115, 0.0067]}, 'share_on_mco0': {'standardized': -0.0142, 'ci': [-0.0437, 0.0057]}, 'share_on_state_growth_pre': {'standardized': -0.0029, 'ci': [-0.0115, 0.005]}}
+exit main with state controls {'unreplaced': 0.132, 'ci': [0.058, 0.195], 'first_stage': -0.958, 'F': 3375.0, 'reduced_form': -0.127, 'rf_ci': [-0.186, -0.056], 'cells': 88281, 'events': 2297, 'clusters': 2297}
+exit_reference_same_sample {'unreplaced': 0.111, 'ci': [0.041, 0.191], 'F': 3404.7, 'cells': 80386, 'events': 2107}
+exit_independent_denominator {'unreplaced': 0.117, 'ci': [0.044, 0.224], 'F': 188.9, 'cells': 80257, 'events': 2106}
+exit_baseline_minus12_to_minus9 {'unreplaced': 0.063, 'ci': [-0.004, 0.152], 'F': 3047.4, 'cells': 78979, 'events': 2068}
+DONE

@@ -1,0 +1,307 @@
+{
+ "events_true_exit": 2509,
+ "cells": 91129,
+ "event_molecules": 2461,
+ "median_national_depth": 0.965,
+ "main": {
+  "unreplaced": 0.095,
+  "ci": [
+   0.025,
+   0.169
+  ],
+  "first_stage": -0.954,
+  "F": 3395.9,
+  "reduced_form": -0.09,
+  "rf_ci": [
+   -0.163,
+   -0.024
+  ],
+  "cells": 90725,
+  "events": 2357,
+  "clusters": 2357
+ },
+ "four_quarters": {
+  "unreplaced": 0.069,
+  "ci": [
+   0.003,
+   0.144
+  ],
+  "first_stage": -0.999,
+  "F": 8114.7,
+  "reduced_form": -0.069,
+  "rf_ci": [
+   -0.145,
+   -0.003
+  ],
+  "cells": 90695,
+  "events": 2357,
+  "clusters": 2357
+ },
+ "state_clusters": {
+  "unreplaced": 0.095,
+  "ci": [
+   0.02,
+   0.157
+  ],
+  "first_stage": -0.954,
+  "F": 5712.5,
+  "reduced_form": -0.09,
+  "rf_ci": [
+   -0.147,
+   -0.019
+  ],
+  "cells": 90725,
+  "events": 2357,
+  "clusters": 52
+ },
+ "full_depth_instrument": {
+  "unreplaced": 0.104,
+  "ci": [
+   0.037,
+   0.177
+  ],
+  "first_stage": -0.966,
+  "F": 3054.6,
+  "reduced_form": -0.1,
+  "rf_ci": [
+   -0.175,
+   -0.037
+  ],
+  "cells": 90755,
+  "events": 2361,
+  "clusters": 2361
+ },
+ "unweighted": {
+  "unreplaced": 0.102,
+  "ci": [
+   0.042,
+   0.16
+  ],
+  "first_stage": -0.966,
+  "F": 24657.8,
+  "reduced_form": -0.098,
+  "rf_ci": [
+   -0.155,
+   -0.04
+  ],
+  "cells": 90725,
+  "events": 2357,
+  "clusters": 2357
+ },
+ "markets_below_1562": {
+  "unreplaced": 0.135,
+  "ci": [
+   0.063,
+   0.208
+  ],
+  "first_stage": -0.973,
+  "F": 21902.7,
+  "reduced_form": -0.131,
+  "rf_ci": [
+   -0.202,
+   -0.062
+  ],
+  "cells": 45410,
+  "events": 2176,
+  "clusters": 2176
+ },
+ "markets_at_or_above_1562": {
+  "unreplaced": 0.09,
+  "ci": [
+   0.007,
+   0.16
+  ],
+  "first_stage": -0.955,
+  "F": 3109.7,
+  "reduced_form": -0.086,
+  "rf_ci": [
+   -0.156,
+   -0.007
+  ],
+  "cells": 44698,
+  "events": 1570,
+  "clusters": 1570
+ },
+ "event_study": {
+  "-4": {
+   "own": {
+    "est": -0.079,
+    "ci": [
+     -0.204,
+     0.022
+    ],
+    "cells": 90933,
+    "events": 2359
+   },
+   "molecule": {
+    "est": 0.035,
+    "ci": [
+     -0.004,
+     0.071
+    ],
+    "cells": 90886,
+    "events": 2359
+   }
+  },
+  "-3": {
+   "own": {
+    "est": -0.226,
+    "ci": [
+     -0.359,
+     -0.107
+    ],
+    "cells": 90924,
+    "events": 2359
+   },
+   "molecule": {
+    "est": -0.02,
+    "ci": [
+     -0.061,
+     0.019
+    ],
+    "cells": 90837,
+    "events": 2359
+   }
+  },
+  "-2": {
+   "own": {
+    "est": -0.355,
+    "ci": [
+     -0.502,
+     -0.233
+    ],
+    "cells": 90927,
+    "events": 2359
+   },
+   "molecule": {
+    "est": 0.003,
+    "ci": [
+     -0.051,
+     0.045
+    ],
+    "cells": 90823,
+    "events": 2359
+   }
+  },
+  "-1": {
+   "own": {
+    "est": -0.457,
+    "ci": [
+     -0.643,
+     -0.298
+    ],
+    "cells": 90926,
+    "events": 2359
+   },
+   "molecule": {
+    "est": -0.014,
+    "ci": [
+     -0.079,
+     0.045
+    ],
+    "cells": 90785,
+    "events": 2358
+   }
+  },
+  "0": {
+   "own": {
+    "est": -0.579,
+    "ci": [
+     -0.791,
+     -0.391
+    ],
+    "cells": 90938,
+    "events": 2359
+   },
+   "molecule": {
+    "est": -0.035,
+    "ci": [
+     -0.118,
+     0.029
+    ],
+    "cells": 90783,
+    "events": 2358
+   }
+  },
+  "1": {
+   "own": {
+    "est": -0.893,
+    "ci": [
+     -0.948,
+     -0.85
+    ],
+    "cells": 90942,
+    "events": 2359
+   },
+   "molecule": {
+    "est": -0.093,
+    "ci": [
+     -0.16,
+     -0.016
+    ],
+    "cells": 90751,
+    "events": 2357
+   }
+  },
+  "2": {
+   "own": {
+    "est": -1.017,
+    "ci": [
+     -1.03,
+     -1.003
+    ],
+    "cells": 90944,
+    "events": 2359
+   },
+   "molecule": {
+    "est": -0.091,
+    "ci": [
+     -0.175,
+     -0.026
+    ],
+    "cells": 90689,
+    "events": 2357
+   }
+  },
+  "3": {
+   "own": {
+    "est": -1.037,
+    "ci": [
+     -1.052,
+     -1.025
+    ],
+    "cells": 90945,
+    "events": 2359
+   },
+   "molecule": {
+    "est": -0.035,
+    "ci": [
+     -0.12,
+     0.033
+    ],
+    "cells": 90646,
+    "events": 2356
+   }
+  },
+  "4": {
+   "own": {
+    "est": -1.049,
+    "ci": [
+     -1.064,
+     -1.035
+    ],
+    "cells": 90945,
+    "events": 2359
+   },
+   "molecule": {
+    "est": -0.064,
+    "ci": [
+     -0.131,
+     0.01
+    ],
+    "cells": 90595,
+    "events": 2357
+   }
+  }
+ }
+}

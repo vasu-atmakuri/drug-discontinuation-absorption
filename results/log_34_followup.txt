@@ -1,0 +1,8 @@
+exits split-half {'corr_mean': 0.532, 'corr_ci': [-0.716, 0.831], 'weighted_corr_mean': 0.354, 'weighted_corr_ci': [-0.096, 0.654]}
+exits lowest slopes (states with above-median information): {'NY': -0.34200000762939453, 'WA': -0.3019999861717224, 'MD': -0.2980000078678131, 'MI': -0.2919999957084656, 'NM': -0.2709999978542328} highest: {'MA': -0.010999999940395355, 'AZ': 0.06499999761581421, 'WI': 0.09200000017881393, 'LA': 0.1770000010728836, 'OH': 0.421999990940094}
+recalls split-half {'corr_mean': -0.135, 'corr_ci': [-0.378, 0.193], 'weighted_corr_mean': -0.155, 'weighted_corr_ci': [-0.476, 0.175]}
+recalls lowest slopes (states with above-median information): {'NY': -0.39500001072883606, 'IL': -0.24699999392032623, 'RI': -0.20200000703334808, 'CT': -0.18199999630451202, 'OR': -0.11299999803304672} highest: {'NJ': 0.13600000739097595, 'TX': 0.24699999392032623, 'IA': 0.3190000057220459, 'VA': 0.4620000123977661, 'NC': 0.48399999737739563}
+recall_markets_below_median {'unreplaced': 0.182, 'ci': [0.011, 0.401], 'first_stage': -0.835, 'F': 623.1, 'reduced_form': -0.152, 'rf_ci': [-0.335, -0.009], 'cells': 24852, 'events': 1148, 'clusters': 960}
+recall_markets_at_or_above_median {'unreplaced': 0.035, 'ci': [-0.102, 0.144], 'first_stage': -0.83, 'F': 298.8, 'reduced_form': -0.029, 'rf_ci': [-0.125, 0.081], 'cells': 24885, 'events': 854, 'clusters': 757}
+recall_unweighted_state_clusters {'unreplaced': 0.163, 'ci': [0.077, 0.233], 'first_stage': -0.828, 'F': 865.8, 'reduced_form': -0.135, 'rf_ci': [-0.199, -0.063], 'cells': 50094, 'events': 1267, 'clusters': 52}
+DONE

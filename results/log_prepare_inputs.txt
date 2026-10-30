@@ -1,0 +1,37 @@
+sdud state 2013 2811325
+sdud state 2014 2951258
+sdud state 2015 3129845
+sdud state 2016 3250772
+sdud state 2017 3340603
+sdud state 2018 3400455
+sdud state 2019 3467278
+sdud state 2020 3437494
+sdud state 2021 3528028
+sdud state 2022 3626663
+sdud state 2023 3727557
+sdud state 2024 3737486
+sdud state 2025 3740208
+
+comparison with the current inputs:
+IDENTICAL  data/raw/sdud_state/st2013.csv.gz
+IDENTICAL  data/raw/sdud_state/st2014.csv.gz
+IDENTICAL  data/raw/sdud_state/st2015.csv.gz
+IDENTICAL  data/raw/sdud_state/st2016.csv.gz
+IDENTICAL  data/raw/sdud_state/st2017.csv.gz
+IDENTICAL  data/raw/sdud_state/st2018.csv.gz
+IDENTICAL  data/raw/sdud_state/st2019.csv.gz
+IDENTICAL  data/raw/sdud_state/st2020.csv.gz
+IDENTICAL  data/raw/sdud_state/st2021.csv.gz
+IDENTICAL  data/raw/sdud_state/st2022.csv.gz
+IDENTICAL  data/raw/sdud_state/st2023.csv.gz
+IDENTICAL  data/raw/sdud_state/st2024.csv.gz
+IDENTICAL  data/raw/sdud_state/st2025.csv.gz
+IDENTICAL  data/inputs/mdrp/rebate_pq.csv
+IDENTICAL  data/inputs/mdrp/rebate_static.csv
+IDENTICAL  data/inputs/mkeys.csv
+IDENTICAL  data/inputs/rep_codes.csv
+IDENTICAL  data/inputs/nat_grid.csv.gz
+IDENTICAL  data/inputs/ndc_epc.csv
+IDENTICAL  data/inputs/drug-shortages.json
+IDENTICAL  data/inputs/fda_recall_events.csv
+ALL IDENTICAL

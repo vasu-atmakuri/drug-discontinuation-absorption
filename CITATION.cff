@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper and this repository."
+title: "Market Absorption of Drug Discontinuations and the Limits of Early Warning: Evidence from Public U.S. Medicaid Data"
+authors:
+  - family-names: Atmakuri
+    given-names: Vasu
+  - family-names: Kidambi
+    given-names: Souseelya
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/vasu-atmakuri/drug-discontinuation-absorption"
+keywords:
+  - drug discontinuation
+  - drug shortage
+  - Medicaid
+  - market absorption
+  - early warning
