@@ -1,5 +1,6 @@
 # Data are public but large; they are downloaded and rebuilt, not committed (see README).
-data/raw/
+data/raw/*
+!data/raw/sdud_state/
 data/derived/
 data/rebuild/
 
