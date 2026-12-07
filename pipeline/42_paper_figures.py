@@ -48,7 +48,7 @@ for i,(s,lab) in enumerate([("exits","True exits"),("recalls","FDA recalls")]):
         ax[0].barh(y,un,left=left_pos,color="white",edgecolor=C2,hatch="////",height=0.55,lw=0.6,label="Not replaced" if i==0 else None)
         ax[0].text(left_pos+un+0.02,y,f"{un:.0%} not replaced",va="center",fontsize=6.3,color=C2)
     else:
-        ax[0].text(left_pos+0.02,y,f"fully replaced\n(estimate {un:+.0%})",va="center",fontsize=6.0,color=C2)
+        ax[0].text(left_pos+0.02,y,f"no detectable\nunreplaced share\n(estimate {un:+.0%})",va="center",fontsize=6.0,color=C2)
 ax[0].set_yticks([1,0]); ax[0].set_yticklabels(["True exits","FDA recalls"]); ax[0].axvline(0,color="black",lw=0.5)
 ax[0].set_xlim(-0.1,1.32); ax[0].set_xticks([0,0.5,1.0]); ax[0].set_xticklabels(["0","50%","100%"])
 ax[0].set_xlabel("Share of the lost dispensing"); ax[0].set_title("Who replaces the loss",fontsize=7.5)
