@@ -21,7 +21,7 @@ ax[0].axhline(YA.y_exit4.mean(),ls="--",color=GR,lw=0.8); ax[0].text(20,YA.y_exi
 ax[0].set_title("Year-ahead test, 2018-2024"); ax[0].set_ylabel("Precision (share that exit)")
 for y,c,nm in [("y_mdrp",C1,"MDRP terminations\n2026Q1-Q2"),("y_fda",C2,"FDA 'To Be\nDiscontinued' 2026")]:
     ax[1].plot(ks,prec(PS[y].values,PS.prob.values),"o-",color=c,ms=3,lw=1.2,label=nm); ax[1].axhline(PS[y].mean(),ls="--",color=c,lw=0.7)
-ax[1].set_title("Prospective, scored at 2026Q1"); ax[1].legend(frameon=False,loc="upper right",fontsize=6.2,handlelength=1.5)
+ax[1].set_title("Out-of-time test, 2026"); ax[1].legend(frameon=False,loc="upper right",fontsize=6.2,handlelength=1.5)
 for a in ax: a.set_xscale("log"); a.set_xticks(ks); a.set_xticklabels([f"{k:g}" for k in ks]); a.set_xlabel("Top k% of scores"); a.set_ylim(0,None)
 fig.tight_layout(); fig.savefig(f"{OUT}/fig2_lift.pdf"); plt.close(fig)
 
