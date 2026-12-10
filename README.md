@@ -52,5 +52,11 @@ cd pipeline && bash run_all.sh 2>&1 | tee ../results/run_all.log   # about an ho
 `prepare_inputs.py` without `--install` rebuilds into `data/rebuild/` and reports whether each file is identical to
 the committed one. All random seeds are fixed. The run stops at the first failing step; its log is in `results/`.
 
+## Citation
+V. Atmakuri and S. Kidambi, "Market Absorption of Drug Discontinuations and the Limits of Early Warning: Evidence from
+Public U.S. Medicaid Data," in *Proc. 2027 IEEE International Conference on Semantic Computing (ICSC)*, 2027, to appear.
+The paper itself is not included in this repository; the IEEE Xplore link will be added on publication.
+
 ## License
-Code: MIT (`LICENSE`). Results and figures: CC BY 4.0 (`LICENSE-RESULTS.md`). Please cite the paper (`CITATION.cff`).
+Code: MIT (`LICENSE`). Results tables and JSON: CC BY 4.0. Figures that appear in the paper: (c) 2027 IEEE, provided
+for reproducibility (`LICENSE-RESULTS.md`).

@@ -1,11 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this code or these results, please cite the paper and this repository."
-title: "Market Absorption of Drug Discontinuations and the Limits of Early Warning: Evidence from Public U.S. Medicaid Data"
+title: "Market Absorption of Drug Discontinuations and the Limits of Early Warning: Evidence from Public U.S. Medicaid Data: code and results"
 authors:
   - family-names: Atmakuri
     given-names: Vasu
+    orcid: "https://orcid.org/0009-0007-5955-2466"
   - family-names: Kidambi
     given-names: Souseelya
+    orcid: "https://orcid.org/0009-0003-9788-8949"
 version: "1.0"
 license: MIT
 repository-code: "https://github.com/vasu-atmakuri/drug-discontinuation-absorption"
@@ -15,3 +17,16 @@ keywords:
   - Medicaid
   - market absorption
   - early warning
+preferred-citation:
+  type: conference-paper
+  title: "Market Absorption of Drug Discontinuations and the Limits of Early Warning: Evidence from Public U.S. Medicaid Data"
+  authors:
+    - family-names: Atmakuri
+      given-names: Vasu
+    - family-names: Kidambi
+      given-names: Souseelya
+  collection-title: "Proceedings of the 2027 IEEE International Conference on Semantic Computing (ICSC)"
+  publisher:
+    name: IEEE
+  year: 2027
+  notes: "Accepted, to appear."
